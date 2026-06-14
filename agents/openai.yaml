@@ -1,0 +1,4 @@
+interface:
+  display_name: "竹点正文配图"
+  short_description: "用竹点熊猫生成中文正文配图、shot list 和改图提示"
+  default_prompt: "Use $zhudian-illustrations 为这篇中文文章设计并生成 4 张竹点手绘正文配图。"
